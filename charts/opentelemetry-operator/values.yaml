@@ -358,6 +358,8 @@ role:
 ##
 clusterRole:
   create: true
+  # When set to true, uses fine-grained kubelet authorization. Requires Kubernetes 1.32+
+  fineGrainedAuthorization: false
 
 affinity: {}
 tolerations: []

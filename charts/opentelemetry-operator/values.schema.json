@@ -1931,6 +1931,11 @@
           "examples": [
             true
           ]
+        },
+        "fineGrainedAuthorization": {
+          "type": "boolean",
+          "default": false,
+          "title": "Fine-grained kubelet authorization"
         }
       },
       "examples": [

@@ -181,16 +181,20 @@ rules:
       - get
       - list
       - watch
+{{- if not .Values.clusterRole.fineGrainedAuthorization }}
   - apiGroups:
       - ""
     resources:
       - nodes/proxy
     verbs:
       - get
+{{- end }}
   - apiGroups:
       - ""
     resources:
       - nodes/stats
+      - nodes/metrics
+      - nodes/pods
     verbs:
       - get
   - apiGroups:

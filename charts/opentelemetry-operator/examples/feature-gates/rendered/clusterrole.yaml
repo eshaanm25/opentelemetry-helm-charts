@@ -172,6 +172,8 @@ rules:
       - ""
     resources:
       - nodes/stats
+      - nodes/metrics
+      - nodes/pods
     verbs:
       - get
   - apiGroups:
