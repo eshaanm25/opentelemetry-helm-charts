@@ -4201,6 +4201,9 @@
         "enabled": {
           "type": "boolean"
         },
+        "fineGrainedAuthorization": {
+          "type": "boolean"
+        },
         "annotations": {
           "type": "object"
         },

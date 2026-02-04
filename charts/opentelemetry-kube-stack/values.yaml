@@ -582,6 +582,9 @@ clusterRole:
   # Whether the cluster role is enabled or not
   enabled: true
 
+  # When set to true, uses fine-grained kubelet authorization. Requires Kubernetes 1.32+
+  fineGrainedAuthorization: false
+
   # Annotations for the cluster role
   annotations: {}
 
